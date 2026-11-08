@@ -24,10 +24,11 @@ function Hero() {
           </h2>
 
           <p className="max-w-3xl text-slate-400 mt-6 text-lg leading-8">
-            Building and documenting enterprise networking solutions using
-            Cisco technologies, Packet Tracer, IPv4, IPv6, VLANs, routing,
-            switching, and network security.
-          </p>
+  Building and documenting practical enterprise networking solutions
+  using Cisco technologies, Packet Tracer, IPv4, IPv6, VLANs, routing,
+  and switching, while developing foundational cybersecurity skills
+  through structured learning and hands-on practice.
+</p>
         </div>
 
         {/* NOC Status */}
@@ -41,10 +42,10 @@ function Hero() {
           />
 
           <StatusCard
-            title="Cisco Certificates"
-            value="2"
-            status="Verified"
-          />
+  title="Cisco Courses"
+  value="3"
+  status="Completed"
+/>
 
           <StatusCard
             title="Projects"

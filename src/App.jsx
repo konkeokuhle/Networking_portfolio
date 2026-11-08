@@ -1,5 +1,4 @@
 import { Routes, Route } from "react-router-dom";
-import IPv6AddressingDetails from "./pages/IPV6AddressingDetails";
 import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
 import Skills from "./components/sections/Skills";
@@ -8,6 +7,7 @@ import DHCPDetails from "./pages/DHCPDetails";
 import LabDetails from "./pages/LabDetails";
 import ACLDetails from "./pages/ACLDetails";
 import IPv4SubnettingDetails from "./pages/IPV4SubnettingDetails";
+import IPv6AddressingDetails from "./pages/IPV6AddressingDetails";
 import Certifications from "./components/sections/Certifications";
 import MachineLearning from "./components/sections/MachineLearning";
 function Home() {
@@ -37,6 +37,10 @@ function App() {
       <Route path="/" element={<Home />} />
       <Route path="/labs/vlan-routing" element={<LabDetails />} />
       <Route path="/labs/acl-security" element={<ACLDetails />} />
+      <Route
+  path="/labs/ipv6-addressing"
+  element={<IPv6AddressingDetails />}
+/>
     </Routes>
   );
 }

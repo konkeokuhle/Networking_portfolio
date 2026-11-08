@@ -39,6 +39,11 @@ const skills = [
     category: "Infrastructure",
     level: "Learning",
   },
+  {
+  name: "Cybersecurity Fundamentals",
+  category: "Security",
+  level: "Foundational",
+},
 ];
 
 function Skills() {

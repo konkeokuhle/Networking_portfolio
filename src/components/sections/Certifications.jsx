@@ -1,3 +1,4 @@
+
 import networkingBasics from "../../assets/certifications/networking-basics.png";
 import networkAddressing from "../../assets/certifications/network-addressing-trouleshooting.png";
 
@@ -16,7 +17,6 @@ const certifications = [
       "Protocols",
     ],
   },
-
   {
     name: "Network Addressing and Basic Troubleshooting",
     provider: "Cisco Networking Academy",
@@ -31,6 +31,19 @@ const certifications = [
       "Troubleshooting",
     ],
   },
+  {
+    name: "Introduction to Cybersecurity",
+    provider: "Cisco Networking Academy",
+    category: "Cybersecurity",
+    status: "Course Completed",
+    description:
+      "Completed introductory cybersecurity coursework covering cybersecurity concepts, common threats, and ways to protect digital systems.",
+    skills: [
+      "Cybersecurity Fundamentals",
+      "Threat Awareness",
+      "Security Best Practices",
+    ],
+  },
 ];
 
 function Certifications() {
@@ -40,43 +53,35 @@ function Certifications() {
       className="bg-slate-950 text-white py-24 px-6"
     >
       <div className="max-w-7xl mx-auto">
-
-        {/* Header */}
-
         <div className="mb-12">
           <p className="text-blue-400 text-sm font-semibold tracking-[4px] uppercase">
             Certifications & Credentials
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold mt-3">
-            Cisco Credentials
+            Cisco Credentials & Courses
           </h2>
 
           <p className="text-slate-400 max-w-3xl mt-5 leading-7">
-            Industry credentials supporting my development in networking,
-            network addressing, and troubleshooting.
+            Cisco Networking Academy learning achievements supporting my
+            development in networking, troubleshooting, and cybersecurity.
           </p>
         </div>
 
-        {/* Stats */}
-
         <div className="grid md:grid-cols-3 gap-5 mb-10">
-
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
             <p className="text-slate-500 text-xs uppercase tracking-widest">
-              Cisco Credentials
+              Completed Courses
             </p>
-
             <p className="text-4xl font-bold text-blue-400 mt-3">
-              2
+              {certifications.length}
             </p>
           </div>
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
             <p className="text-slate-500 text-xs uppercase tracking-widest">
-              Provider
+              Learning Provider
             </p>
-
             <p className="text-xl font-bold mt-3">
               Cisco Networking Academy
             </p>
@@ -84,44 +89,44 @@ function Certifications() {
 
           <div className="bg-slate-900 border border-slate-800 rounded-xl p-6">
             <p className="text-slate-500 text-xs uppercase tracking-widest">
-              Focus
+              Focus Areas
             </p>
-
             <p className="text-xl font-bold mt-3">
-              Networking
+              Networking & Cybersecurity
             </p>
           </div>
-
         </div>
 
-        {/* Certification Cards */}
-
-        <div className="grid md:grid-cols-2 gap-6">
-
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {certifications.map((certification) => (
             <div
               key={certification.name}
               className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:border-blue-500 transition"
             >
-
-              {/* Certificate Image */}
-
-              <div className="bg-slate-950 p-4">
-                <img
-                  src={certification.image}
-                  alt={`${certification.name} certificate`}
-                  className="w-full h-64 object-contain rounded-lg"
-                />
-              </div>
-
-              {/* Card Content */}
+              {certification.image ? (
+                <div className="bg-slate-950 p-4">
+                  <img
+                    src={certification.image}
+                    alt={`${certification.name} certificate`}
+                    className="w-full h-64 object-contain rounded-lg"
+                  />
+                </div>
+              ) : (
+                <div className="h-64 bg-slate-950 flex flex-col items-center justify-center p-6 text-center">
+                  <span className="text-blue-400 text-sm uppercase tracking-widest">
+                    Cisco Networking Academy
+                  </span>
+                  <h3 className="text-2xl font-bold mt-4">
+                    Introduction to Cybersecurity
+                  </h3>
+                  <p className="text-slate-500 text-sm mt-3">
+                    Course completed
+                  </p>
+                </div>
+              )}
 
               <div className="p-7">
-
-                {/* Provider + Status */}
-
                 <div className="flex items-center justify-between gap-4">
-
                   <span className="text-xs uppercase tracking-wider text-blue-400">
                     {certification.provider}
                   </span>
@@ -129,10 +134,7 @@ function Certifications() {
                   <span className="text-xs font-semibold text-green-400">
                     ● {certification.status}
                   </span>
-
                 </div>
-
-                {/* Name */}
 
                 <h3 className="text-2xl font-bold mt-6">
                   {certification.name}
@@ -142,16 +144,11 @@ function Certifications() {
                   {certification.category}
                 </p>
 
-                {/* Description */}
-
                 <p className="text-slate-400 mt-5 leading-7">
                   {certification.description}
                 </p>
 
-                {/* Skills */}
-
                 <div className="flex flex-wrap gap-2 mt-6">
-
                   {certification.skills.map((skill) => (
                     <span
                       key={skill}
@@ -160,16 +157,11 @@ function Certifications() {
                       {skill}
                     </span>
                   ))}
-
                 </div>
-
               </div>
-
             </div>
           ))}
-
         </div>
-
       </div>
     </section>
   );
