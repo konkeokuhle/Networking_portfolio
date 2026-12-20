@@ -62,6 +62,7 @@ function OfficeStructuredCabling() {
           </p>
         </div>
 
+        {/* Project Overview */}
         <section className="mt-16">
           <h2 className="text-2xl font-bold">
             Project Overview
@@ -77,6 +78,7 @@ function OfficeStructuredCabling() {
           </p>
         </section>
 
+        {/* Implementation Evidence */}
         <section className="mt-14">
           <h2 className="text-2xl font-bold mb-6">
             Implementation Evidence
@@ -109,6 +111,38 @@ function OfficeStructuredCabling() {
           </div>
         </section>
 
+        {/* Packet Tracer Download */}
+        <section className="mt-16 bg-slate-900 border border-blue-900/50 rounded-xl p-7">
+          <p className="text-blue-400 text-sm font-semibold uppercase tracking-[3px]">
+            Practical Project Files
+          </p>
+
+          <h2 className="text-2xl font-bold mt-3">
+            Packet Tracer Activity
+          </h2>
+
+          <p className="text-slate-400 leading-7 mt-4 max-w-3xl">
+            Download the original Cisco Packet Tracer activity
+            file associated with this structured cabling project.
+            The file provides an opportunity to inspect the
+            practical activity in Packet Tracer.
+          </p>
+
+          <a
+            href="/projects/office-structured-cabling/files/Create%20Realistic%20Structured%20Cabling%20in%20the%20Physical%20Workspace%20and%20Cabling%20Devices%20in%20a%20Rack%20(3).pka"
+            download
+            className="inline-flex items-center gap-3 mt-6 px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-lg transition"
+          >
+            Download Packet Tracer File
+            <span aria-hidden="true">↓</span>
+          </a>
+
+          <p className="text-slate-500 text-xs mt-4">
+            File format: .pka | Requires Cisco Packet Tracer
+          </p>
+        </section>
+
+        {/* Technologies and Skills */}
         <section className="mt-16">
           <h2 className="text-2xl font-bold">
             Technologies and Skills
@@ -135,6 +169,7 @@ function OfficeStructuredCabling() {
           </div>
         </section>
 
+        {/* Testing and Verification */}
         <section className="mt-16 bg-slate-900 border border-slate-800 rounded-xl p-7">
           <h2 className="text-2xl font-bold">
             Testing and Verification
@@ -153,6 +188,7 @@ function OfficeStructuredCabling() {
           </p>
         </section>
 
+        {/* Learning Outcomes */}
         <section className="mt-16">
           <h2 className="text-2xl font-bold">
             Learning Outcomes
@@ -182,3 +218,4 @@ function OfficeStructuredCabling() {
 }
 
 export default OfficeStructuredCabling;
+

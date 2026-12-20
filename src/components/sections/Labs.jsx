@@ -1,4 +1,5 @@
 
+
 import { Link } from "react-router-dom";
 
 const labs = [
@@ -16,6 +17,23 @@ const labs = [
       "Ethernet",
       "DHCP",
       "Physical Mode",
+    ],
+  },
+  {
+    name: "Enterprise Wireless Connectivity",
+    category: "Wireless Networking",
+    status: "Completed",
+    route: "/labs/wireless-connectivity",
+    description:
+      "Implemented wireless connectivity in a simulated office environment using Cisco Packet Tracer. Connected a laptop to a secured employee WLAN, paired Bluetooth devices, and configured smartphone-to-laptop cellular tethering.",
+    technologies: [
+      "WLAN",
+      "SSID",
+      "WPA2-PSK",
+      "Bluetooth",
+      "Cellular Networking",
+      "IP Addressing",
+      "Cisco Packet Tracer",
     ],
   },
 ];
@@ -38,8 +56,8 @@ function Labs() {
 
           <p className="text-slate-400 max-w-3xl mt-5">
             Documenting practical network infrastructure,
-            configuration, implementation, and troubleshooting
-            projects using Cisco technologies.
+            wireless connectivity, implementation, and
+            troubleshooting projects using Cisco technologies.
           </p>
         </div>
 

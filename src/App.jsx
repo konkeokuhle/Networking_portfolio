@@ -1,4 +1,5 @@
 import { Routes, Route } from "react-router-dom";
+import WirelessConnectivity from "./pages/WirelessConnectivity";
 import Navbar from "./components/layout/Navbar";
 import Hero from "./components/sections/Hero";
 import Skills from "./components/sections/Skills";
@@ -31,7 +32,10 @@ function App() {
   path="/labs/dhcp-network"
   element={<DHCPDetails />}
 />
-
+<Route
+  path="/labs/wireless-connectivity"
+  element={<WirelessConnectivity />}
+/>
 <Route
   path="/labs/ipv4-subnetting"
   element={<IPv4SubnettingDetails />}
