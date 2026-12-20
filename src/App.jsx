@@ -10,6 +10,7 @@ import IPv4SubnettingDetails from "./pages/IPV4SubnettingDetails";
 import IPv6AddressingDetails from "./pages/IPV6AddressingDetails";
 import Certifications from "./components/sections/Certifications";
 import MachineLearning from "./components/sections/MachineLearning";
+import OfficeStructuredCabling from "./pages/OfficeStructuredCabling";
 function Home() {
   return (
     <>
@@ -30,6 +31,7 @@ function App() {
   path="/labs/dhcp-network"
   element={<DHCPDetails />}
 />
+
 <Route
   path="/labs/ipv4-subnetting"
   element={<IPv4SubnettingDetails />}
@@ -40,6 +42,10 @@ function App() {
       <Route
   path="/labs/ipv6-addressing"
   element={<IPv6AddressingDetails />}
+/>
+<Route
+  path="/labs/office-structured-cabling"
+  element={<OfficeStructuredCabling />}
 />
     </Routes>
   );
